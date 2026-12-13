@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 910" width="1600" height="910" role="img" aria-labelledby="title desc">
+  <title id="title">Red Letter</title>
+  <desc id="desc">A red envelope folded into a skull. History is written in Blood. Two points in time. No eraser.</desc>
+  <defs>
+    <path id="skull" fill-rule="evenodd" d="M5 28 Q64 18 123 28 L111 83Q87 85 82 103L74 106L71 94L68 107H60L57 94L54 106L46 103Q41 85 17 83Z M5 28L56 56 Q51 77 34 68 L17 83 L28 62 L28 51Z M123 28L72 56 Q77 77 94 68 L111 83 L100 62 L100 51Z M64 70Q49 89 64 83Q79 89 64 70Z"/>
+    <path id="outline" d="M5 28 Q64 18 123 28 L111 83Q87 85 82 103L74 106L71 94L68 107H60L57 94L54 106L46 103Q41 85 17 83Z"/>
+    <g id="trace" fill="#0c0b0e">
+      <use xlink:href="#outline"/>
+      <use xlink:href="#skull" stroke="#ff2939" stroke-width=".72" stroke-linejoin="round"/>
+    </g>
+    <radialGradient id="wash"><stop stop-color="#480b17"/><stop offset="1" stop-color="#0c0b0e"/></radialGradient>
+    <linearGradient id="rule"><stop stop-color="#aa2636"/><stop offset="1" stop-color="#aa2636" stop-opacity="0"/></linearGradient>
+    <g id="point">
+      <rect x="0" y="-1" width="198" height="2" fill="url(#rule)"/>
+      <circle r="6.5" fill="#ff2939"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .left, .right { animation: echo 1.25s cubic-bezier(.22,.74,.3,1) 1 both }
+        .left { --shift: -34px }
+        .right { --shift: 34px }
+      }
+      @keyframes echo {
+        0%, 100% { transform: translateX(0); opacity: 1 }
+        27% { transform: translateX(var(--shift)); opacity: .45 }
+      }
+    </style>
+  </defs>
+  <rect width="1600" height="910" fill="#0c0b0e" rx="22"/>
+  <ellipse cx="800" cy="255" rx="790" ry="254" fill="url(#wash)"/>
+  <g>
+    <g opacity="0.01"><g class="left" style="animation-delay:0.682s"><use xlink:href="#trace" transform="translate(-60 195) rotate(-29) scale(2.07031) translate(-64 -64)"/></g></g>
+    <g opacity="0.021"><g class="left" style="animation-delay:0.620s"><use xlink:href="#trace" transform="translate(19 200) rotate(-27) scale(2.17188) translate(-64 -64)"/></g></g>
+    <g opacity="0.043"><g class="left" style="animation-delay:0.558s"><use xlink:href="#trace" transform="translate(98 205) rotate(-25) scale(2.27344) translate(-64 -64)"/></g></g>
+    <g opacity="0.073"><g class="left" style="animation-delay:0.496s"><use xlink:href="#trace" transform="translate(177 210) rotate(-23) scale(2.37500) translate(-64 -64)"/></g></g>
+    <g opacity="0.1"><g class="left" style="animation-delay:0.434s"><use xlink:href="#trace" transform="translate(256 215) rotate(-21) scale(2.47656) translate(-64 -64)"/></g></g>
+    <g opacity="0.13"><g class="left" style="animation-delay:0.372s"><use xlink:href="#trace" transform="translate(335 220) rotate(-19) scale(2.57813) translate(-64 -64)"/></g></g>
+    <g opacity="0.155"><g class="left" style="animation-delay:0.310s"><use xlink:href="#trace" transform="translate(414 225) rotate(-17) scale(2.67969) translate(-64 -64)"/></g></g>
+    <g opacity="0.2"><g class="left" style="animation-delay:0.248s"><use xlink:href="#trace" transform="translate(493 230) rotate(-15) scale(2.78125) translate(-64 -64)"/></g></g>
+    <g opacity="0.27"><g class="left" style="animation-delay:0.186s"><use xlink:href="#trace" transform="translate(572 235) rotate(-13) scale(2.88281) translate(-64 -64)"/></g></g>
+    <g opacity="0.39"><g class="left" style="animation-delay:0.124s"><use xlink:href="#trace" transform="translate(651 240) rotate(-11) scale(2.98438) translate(-64 -64)"/></g></g>
+    <g opacity="0.56"><g class="left" style="animation-delay:0.062s"><use xlink:href="#trace" transform="translate(730 245) rotate(-9) scale(3.08594) translate(-64 -64)"/></g></g>
+    <g opacity="0.01"><g class="right" style="animation-delay:0.682s"><use xlink:href="#trace" transform="translate(1678 195) rotate(15) scale(2.07031) translate(-64 -64)"/></g></g>
+    <g opacity="0.021"><g class="right" style="animation-delay:0.620s"><use xlink:href="#trace" transform="translate(1599 200) rotate(13) scale(2.17188) translate(-64 -64)"/></g></g>
+    <g opacity="0.043"><g class="right" style="animation-delay:0.558s"><use xlink:href="#trace" transform="translate(1520 205) rotate(11) scale(2.27344) translate(-64 -64)"/></g></g>
+    <g opacity="0.073"><g class="right" style="animation-delay:0.496s"><use xlink:href="#trace" transform="translate(1441 210) rotate(9) scale(2.37500) translate(-64 -64)"/></g></g>
+    <g opacity="0.1"><g class="right" style="animation-delay:0.434s"><use xlink:href="#trace" transform="translate(1362 215) rotate(7) scale(2.47656) translate(-64 -64)"/></g></g>
+    <g opacity="0.13"><g class="right" style="animation-delay:0.372s"><use xlink:href="#trace" transform="translate(1283 220) rotate(5) scale(2.57813) translate(-64 -64)"/></g></g>
+    <g opacity="0.155"><g class="right" style="animation-delay:0.310s"><use xlink:href="#trace" transform="translate(1204 225) rotate(3) scale(2.67969) translate(-64 -64)"/></g></g>
+    <g opacity="0.2"><g class="right" style="animation-delay:0.248s"><use xlink:href="#trace" transform="translate(1125 230) rotate(1) scale(2.78125) translate(-64 -64)"/></g></g>
+    <g opacity="0.27"><g class="right" style="animation-delay:0.186s"><use xlink:href="#trace" transform="translate(1046 235) rotate(-1) scale(2.88281) translate(-64 -64)"/></g></g>
+    <g opacity="0.39"><g class="right" style="animation-delay:0.124s"><use xlink:href="#trace" transform="translate(967 240) rotate(-3) scale(2.98438) translate(-64 -64)"/></g></g>
+    <g opacity="0.56"><g class="right" style="animation-delay:0.062s"><use xlink:href="#trace" transform="translate(888 245) rotate(-5) scale(3.08594) translate(-64 -64)"/></g></g>
+  </g>
+  <g transform="translate(809 250) rotate(-7) scale(3.1875) translate(-64 -64)">
+    <use xlink:href="#outline" fill="#0c0b0e" stroke="#0c0b0e" stroke-linejoin="round" stroke-width="3.5"/>
+    <use xlink:href="#skull" fill="#ff2939"/>
+  </g>
+  <g transform="translate(298 458) scale(1.488 1.6)">
+    <path fill="#fff5e2" transform="translate(0 0)" fill-rule="evenodd" d="M0 0H41Q71 0 71 29Q71 45 56 51C66 54 70 62 70 75L71 90Q71 97 74 100H49Q46 96 46 88L45 75Q44 62 33 62H25V100H0Z M25 20V42H36Q46 42 46 31Q46 20 36 20Z"/>
+    <path fill="#fff5e2" transform="translate(79 0)" fill-rule="evenodd" d="M0 0H63V21H25V39H59V59H25V79H64V100H0Z"/>
+    <path fill="#fff5e2" transform="translate(149 0)" fill-rule="evenodd" d="M0 0H34C62 0 74 16 74 48V52C74 84 62 100 34 100H0Z M25 21V79H33C46 79 48 70 48 52V48C48 30 46 21 33 21Z"/>
+    <path fill="#fff5e2" transform="translate(252 0)" fill-rule="evenodd" d="M0 0H25V79H59V100H0Z"/>
+    <path fill="#fff5e2" transform="translate(316 0)" fill-rule="evenodd" d="M0 0H63V21H25V39H59V59H25V79H64V100H0Z"/>
+    <path fill="#fff5e2" transform="translate(384 0)" fill-rule="evenodd" d="M0 0H69V22H47V100H22V22H0Z"/>
+    <path fill="#fff5e2" transform="translate(457 0)" fill-rule="evenodd" d="M0 0H69V22H47V100H22V22H0Z"/>
+    <path fill="#fff5e2" transform="translate(531 0)" fill-rule="evenodd" d="M0 0H63V21H25V39H59V59H25V79H64V100H0Z"/>
+    <path fill="#fff5e2" transform="translate(601 0)" fill-rule="evenodd" d="M0 0H41Q71 0 71 29Q71 45 56 51C66 54 70 62 70 75L71 90Q71 97 74 100H49Q46 96 46 88L45 75Q44 62 33 62H25V100H0Z M25 20V42H36Q46 42 46 31Q46 20 36 20Z"/>
+  </g>
+  <text x="800" y="723" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="76" font-weight="500" letter-spacing="-2.5" fill="#fff5e2">History is written in <tspan fill="#ff3343">Blood.</tspan></text>
+  <use xlink:href="#point" transform="translate(357 819) scale(-1 1)"/>
+  <use xlink:href="#point" transform="translate(1243 819)"/>
+  <text x="800" y="834" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="45" letter-spacing="-0.5" fill="#c9c3bb" textLength="796" lengthAdjust="spacingAndGlyphs">Two points in time. No eraser.</text>
+</svg>
